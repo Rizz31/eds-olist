@@ -1,0 +1,34 @@
+# Docker Compose khusus UJI REPLIKASI (U9).
+# Terpisah dari docker-compose.yml utama: nama proyek, nama container, port,
+# dan direktori data berbeda. Tidak menyentuh volume proyek utama.
+#
+# Pemakaian (dari folder salinan proyek):
+#   docker compose -p eds_replika -f deploy/docker-compose.replika.yml up -d
+#
+# Data disimpan sebagai bind mount relatif agar bisa ditempatkan di drive
+# dengan ruang kosong (mis. R:). Ubah REPLIKA_DATA_DIR bila perlu.
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: eds_replika_postgres
+    restart: "no"
+
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+
+    ports:
+      - "${POSTGRES_PORT}:5432"
+
+    volumes:
+      - "${REPLIKA_DATA_DIR:-./.pgdata_replika}:/var/lib/postgresql/data"
+
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}
+      interval: 5s
+      timeout: 5s
+      retries: 10

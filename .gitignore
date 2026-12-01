@@ -4,6 +4,30 @@ __pycache__/
 .pytest_cache/
 *.pyc
 
+# Dataset mentah Olist (~120 MB) tidak di-commit.
+# Unduh dari Kaggle, letakkan di data/raw/, verifikasi dengan CHECKSUMS.txt.
 data/raw/*.csv
+!data/raw/CHECKSUMS.txt
+
+# Snapshot cuaca: CSV beku + manifest checksum WAJIB ikut repo agar replikasi
+# bisa diverifikasi tanpa memanggil API. Payload mentah per state tidak wajib.
 data/snapshots/**/*.json
+!data/snapshots/open_meteo/weather_manifest.json
+!data/snapshots/open_meteo/weather_manifest_candidate_*.json
+!data/snapshots/bmkg/*.json
+
+# Artefak ekspor: ikutkan yang menjadi bukti laporan & baseline freeze.
 data/export/*
+!data/export/ambil_kandidat_validasi.sql
+!data/export/ambil_sampel.sql
+!data/export/dq_sebelum_sesudah.csv
+!data/export/hasil_analisis.csv
+!data/export/hasil_analisis_detail.json
+!data/export/hasil_evaluasi_keluhan.csv
+!data/export/hasil_evaluasi_validasi.csv
+!data/export/kandidat_validasi.csv
+!data/export/sampel_label_100.csv
+!data/export/sampel_label_100_annotated.csv
+!data/export/sampel_validasi_100.csv
+!data/export/replication/
+!data/export/replication/**

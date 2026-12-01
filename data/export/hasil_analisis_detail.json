@@ -1,0 +1,130 @@
+{
+  "seed": 42,
+  "n_bootstrap": 1000,
+  "total_orders": 96470,
+  "caveats": "Seluruh uji bersifat ASOSIASI (bukan sebab-akibat); dataset Olist Brasil dipakai sebagai proxy; variabel pengganggu (jarak, wilayah, musim, kapasitas kurir) memengaruhi hasil; p-value dikoreksi dengan Holm-Bonferroni untuk uji berganda.",
+  "q1": {
+    "overall_late_pct": 6.7731,
+    "overall_ci_95": [
+      6.6176,
+      6.9493
+    ],
+    "peak_month": {
+      "periode": "2018-03",
+      "late_pct": 18.96,
+      "n": 7003
+    },
+    "low_month": {
+      "periode": "2016-10",
+      "late_pct": 0.75,
+      "n": 265
+    },
+    "top_state_100": {
+      "state": "AL",
+      "late_pct": 21.41,
+      "n": 397,
+      "ci_95": [
+        17.38,
+        25.44
+      ]
+    }
+  },
+  "q2": {
+    "n": 95429,
+    "spearman_delay_days": -0.1795,
+    "spearman_delay_days_ci_95": [
+      -0.1855,
+      -0.1732
+    ],
+    "spearman_delay_days_p_holm": 0.0,
+    "spearman_is_late": 0.0697,
+    "spearman_is_late_ci_95": [
+      0.0635,
+      0.0756
+    ],
+    "spearman_is_late_p_holm": 6.10927335990311e-103
+  },
+  "q3": {
+    "n_valid_transit": 96284,
+    "t1_late_pct": 1.78,
+    "t2_late_pct": 2.77,
+    "t3_late_pct": 15.8,
+    "diff_t3_t1_pp": 14.02,
+    "diff_t3_t1_ci_95": [
+      13.6,
+      14.46
+    ],
+    "chi2": 6215.8057,
+    "cramers_v": 0.2541,
+    "p_holm": 0.0,
+    "control_sp": {
+      "n": 40430,
+      "chi2": 1385.1171,
+      "cramers_v": 0.1851,
+      "p_holm": 5.043926890729192e-301
+    },
+    "control_distance_strata": [
+      {
+        "stratum": "<200 km",
+        "n": 24530,
+        "late_t1_pct": 2.71,
+        "late_t3_pct": 12.99,
+        "diff_t3_t1_pp": 10.29,
+        "chi2": 662.18,
+        "p_value": 1.6201076976388885e-144,
+        "cramers_v": 0.1643
+      },
+      {
+        "stratum": "200-500 km",
+        "n": 29982,
+        "late_t1_pct": 0.97,
+        "late_t3_pct": 15.74,
+        "diff_t3_t1_pp": 14.78,
+        "chi2": 2266.178,
+        "p_value": 0.0,
+        "cramers_v": 0.2749
+      },
+      {
+        "stratum": ">=500 km",
+        "n": 40733,
+        "late_t1_pct": 1.32,
+        "late_t3_pct": 16.37,
+        "diff_t3_t1_pp": 15.06,
+        "chi2": 2694.296,
+        "p_value": 0.0,
+        "cramers_v": 0.2572
+      }
+    ]
+  },
+  "q4": {
+    "n_reviews": 95824,
+    "n_late": 6381,
+    "n_ontime": 89443,
+    "mean_late": 2.271,
+    "mean_ontime": 4.29,
+    "median_late": 1.0,
+    "median_ontime": 5.0,
+    "diff_mean": -2.019,
+    "diff_ci_95": [
+      -2.061,
+      -1.981
+    ],
+    "mann_whitney_u": 103366202.5,
+    "p_holm": 0.0,
+    "rank_biserial_r": -0.6378
+  },
+  "q5": {
+    "n_classified": 38948,
+    "n_keluhan_true": 3655,
+    "pct_keluhan_classified": 9.38,
+    "ci_95": [
+      9.09,
+      9.65
+    ],
+    "top_state_100": {
+      "state": "AL",
+      "pct": 19.05,
+      "n": 189
+    }
+  }
+}

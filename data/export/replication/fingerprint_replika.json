@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "staging.olist_customers": 99441,
+    "staging.olist_geolocation": 1000163,
+    "staging.olist_orders": 99441,
+    "staging.olist_order_items": 112650,
+    "staging.olist_order_payments": 103886,
+    "staging.olist_order_reviews": 99224,
+    "staging.olist_products": 32951,
+    "staging.olist_sellers": 3095,
+    "staging.product_category_name_translation": 71,
+    "staging.weather_raw": 20898,
+    "dwh.dim_pelanggan": 99441,
+    "dwh.dim_penjual": 3095,
+    "dwh.dim_produk": 32951,
+    "dwh.dim_lokasi": 27,
+    "dwh.dim_tanggal": 800,
+    "dwh.fact_pengiriman": 96470,
+    "dwh.bridge_pengiriman_produk": 110189,
+    "dwh.fact_cuaca_harian": 20898,
+    "dwh.dq_hasil": 16,
+    "dwh.meta_katalog": 182
+  },
+  "fact_aggregate": {
+    "total": 96470,
+    "late": 6534,
+    "sum_delay": -1145667,
+    "with_review": 95824,
+    "with_complaint": 3655
+  },
+  "hasil_analisis_rows": 13,
+  "dq_rows": 16,
+  "dq_db_rows": 16,
+  "dq_db_stable_sha256": "2476fe0c5f30ccc66b6da579198d42c2a161263e817fe53bae44a0aed52d69bf",
+  "hasil_analisis_sha256": "72245be56fef90932f8395de16d17176caacf7c668e6fc0eb06e5412ed977b93",
+  "content_sha256": "cd9b531d9f1b59c9fa4aef34ed5e4dbaff6006898aa85aa04410cb385f673860",
+  "dq_db_raw_sha256": "1e755bf8f4a154d28f6b460eefa849b832d985047aa39a7de47b2a8e43241796",
+  "dq_t3_volatile": {
+    "latest_snapshot": "2026-12-01T20:28:03.672777+00:00",
+    "age_hours": 0.26
+  },
+  "dq_normalized_csv_sha256": "8275052bf17107f752d6a289e38e1c28d53d954d8b0aeefb10d3ec4d2478f81f",
+  "exported_at_utc": "2026-12-01T20:47:26.618048+00:00"
+}
