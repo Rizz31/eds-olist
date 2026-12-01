@@ -1,0 +1,13 @@
+# Contoh konfigurasi cron Linux/WSL untuk Fase 8 (Enterprise Data System)
+# Catatan: di Windows, padanannya dijalankan lewat scripts/scheduler_fase8.py atau Task Scheduler.
+
+SHELL=/bin/bash
+PATH=/usr/local/bin:/usr/bin:/bin
+PROJECT_DIR=/path/to/Proyek_Enterprise_Data_System
+
+# 1. Simulasi micro-batch replay Olist setiap 5 menit (menulis ke skema `live`, bukan `dwh`)
+*/5 * * * * cd $PROJECT_DIR && .venv/bin/python -m etl.replay_simulator --batch-size 250 --cycles 1 >> log/cron_replay.log 2>&1
+
+# 2. Poller prakiraan cuaca BMKG setiap jam (6 kota adm4, append ke staging.bmkg_forecast_raw)
+# Sumber data prakiraan cuaca: BMKG (https://data.bmkg.go.id/prakiraan-cuaca/)
+0 * * * * cd $PROJECT_DIR && .venv/bin/python -m etl.bmkg_poller --mode live --cycles 1 --report-u4 >> log/cron_bmkg.log 2>&1

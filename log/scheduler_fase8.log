@@ -1,0 +1,30 @@
+2026-12-02 02:19:47,444 | INFO | Scheduler Fase 8 mulai | replay_interval=4.0s (batch=50) | bmkg_interval=100.0s (mode=reproducible) | duration=9.0s
+2026-12-02 02:19:47,445 | INFO | Menjalankan REPLAY_SIMULASI (percobaan 1/3): C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\.venv\Scripts\python.exe -m etl.replay_simulator --batch-size 50 --cycles 1
+2026-12-02 02:19:50,712 | INFO | [REPLAY_SIMULASI] 2026-12-02 02:19:47,830 | INFO | [SIMULASI] Memulai replay_simulator | batch_size=50 | interval=5.00s | cycles=1 | reset=False
+2026-12-02 02:19:50,712 | INFO | [REPLAY_SIMULASI] 2026-12-02 02:19:50,674 | INFO | [SIMULASI] Siklus 1 | batch_id=4 | status=OK | selected=50 | inserted=50 | total_live=350 | rentang=2017-01-06T21:27:49..2017-01-13T17:53:10
+2026-12-02 02:19:50,712 | INFO | Menjalankan BMKG_POLLER (percobaan 1/3): C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\.venv\Scripts\python.exe -m etl.bmkg_poller --mode reproducible --cycles 1 --report-u4
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER] 2026-12-02 02:19:51,213 | INFO | Memulai bmkg_poller | Sumber data prakiraan cuaca: BMKG (https://data.bmkg.go.id/prakiraan-cuaca/)
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER] 2026-12-02 02:19:51,213 | INFO | Konfigurasi: mode=reproducible | cycles=1 | interval=3600.0s | delay_city=1.20s
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER] 2026-12-02 02:19:51,283 | INFO | BMKG [reproducible] | kota=Jakarta Pusat (Kemayoran) | adm4=31.71.03.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:19:51.236720+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER] 2026-12-02 02:19:52,530 | INFO | BMKG [reproducible] | kota=Semarang (Miroto) | adm4=33.74.01.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:19:52.484313+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER] 2026-12-02 02:19:53,775 | INFO | BMKG [reproducible] | kota=Surabaya (Pradah Kalikendal) | adm4=35.78.21.1004 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:19:53.731554+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER] 2026-12-02 02:19:55,026 | INFO | BMKG [reproducible] | kota=Bandung (Cipaganti) | adm4=32.73.02.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:19:54.976868+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER] 2026-12-02 02:19:56,272 | INFO | BMKG [reproducible] | kota=Medan (Pasar Baru) | adm4=12.71.01.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:19:56.227494+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER] 2026-12-02 02:19:57,522 | INFO | BMKG [reproducible] | kota=Makassar (Maricaya) | adm4=73.71.03.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:19:57.474068+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER] 2026-12-02 02:19:57,524 | INFO | Siklus BMKG 1/1 selesai | cycle_id=4 | status=OK | inserted=6 | failed=0
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER] 
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER] [U4 BMKG DUPLICATE CHECK] Sumber data prakiraan cuaca: BMKG (https://data.bmkg.go.id/prakiraan-cuaca/)
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER] Total grup unik (adm4, analysis_date): 12 | Total baris: 24 | Duplikat ekstra: 12
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=12.71.01.1001 | analysis_date=2026-12-01 00:00:00+00:00 | rows=1 | dup=0 | 2026-12-01 19:19:56.227494+00:00 .. 2026-12-01 19:19:56.227494+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=12.71.01.1001 | analysis_date=2026-12-01 12:00:00+00:00 | rows=3 | dup=2 | 2026-12-01 19:19:19.267498+00:00 .. 2026-12-01 19:19:37.036423+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=31.71.03.1001 | analysis_date=2026-12-01 00:00:00+00:00 | rows=1 | dup=0 | 2026-12-01 19:19:51.236720+00:00 .. 2026-12-01 19:19:51.236720+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=31.71.03.1001 | analysis_date=2026-12-01 12:00:00+00:00 | rows=3 | dup=2 | 2026-12-01 19:19:13.832593+00:00 .. 2026-12-01 19:19:31.654344+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=32.73.02.1001 | analysis_date=2026-12-01 00:00:00+00:00 | rows=1 | dup=0 | 2026-12-01 19:19:54.976868+00:00 .. 2026-12-01 19:19:54.976868+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=32.73.02.1001 | analysis_date=2026-12-01 12:00:00+00:00 | rows=3 | dup=2 | 2026-12-01 19:19:17.918352+00:00 .. 2026-12-01 19:19:35.686371+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=33.74.01.1001 | analysis_date=2026-12-01 00:00:00+00:00 | rows=1 | dup=0 | 2026-12-01 19:19:52.484313+00:00 .. 2026-12-01 19:19:52.484313+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=33.74.01.1001 | analysis_date=2026-12-01 12:00:00+00:00 | rows=3 | dup=2 | 2026-12-01 19:19:15.187476+00:00 .. 2026-12-01 19:19:32.997561+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=35.78.21.1004 | analysis_date=2026-12-01 00:00:00+00:00 | rows=1 | dup=0 | 2026-12-01 19:19:53.731554+00:00 .. 2026-12-01 19:19:53.731554+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=35.78.21.1004 | analysis_date=2026-12-01 12:00:00+00:00 | rows=3 | dup=2 | 2026-12-01 19:19:16.564135+00:00 .. 2026-12-01 19:19:34.344984+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=73.71.03.1001 | analysis_date=2026-12-01 00:00:00+00:00 | rows=1 | dup=0 | 2026-12-01 19:19:57.474068+00:00 .. 2026-12-01 19:19:57.474068+00:00
+2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=73.71.03.1001 | analysis_date=2026-12-01 12:00:00+00:00 | rows=3 | dup=2 | 2026-12-01 19:19:20.629424+00:00 .. 2026-12-01 19:19:38.383877+00:00
+2026-12-02 02:19:58,571 | INFO | Scheduler Fase 8 selesai sesuai durasi.
