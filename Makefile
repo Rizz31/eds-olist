@@ -1,4 +1,4 @@
-.PHONY: up down load transform dq test
+.PHONY: up down load transform dq test check-freeze
 
 up:
 	docker compose up -d
@@ -17,3 +17,6 @@ dq:
 
 test:
 	python -m pytest -v
+
+check-freeze:
+	python scripts/check_freeze.py
