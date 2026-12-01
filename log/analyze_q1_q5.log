@@ -1,0 +1,10 @@
+2026-12-02 02:48:45,336 | INFO | Memuat dwh.fact_pengiriman: 96470 baris (seed=42, n_boot=1000)
+2026-12-02 02:49:18,601 | INFO | Analisis selesai. Disimpan ke C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\data\export\hasil_analisis.csv dan C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\data\export\hasil_analisis_detail.json
+2026-12-02 03:13:09,410 | INFO | Memuat dwh.fact_pengiriman: 96470 baris (seed=42, n_boot=1000)
+2026-12-02 03:14:04,915 | INFO | Analisis selesai. Disimpan ke C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\data\export\hasil_analisis.csv dan C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\data\export\hasil_analisis_detail.json
+2026-12-02 03:14:21,175 | INFO | Memuat dwh.fact_pengiriman: 96470 baris (seed=42, n_boot=1000)
+2026-12-02 03:15:15,046 | INFO | Analisis selesai. Disimpan ke C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\data\export\hasil_analisis.csv dan C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\data\export\hasil_analisis_detail.json
+2026-12-02 03:15:45,830 | INFO | Memuat dwh.fact_pengiriman: 96470 baris (seed=42, n_boot=1000)
+2026-12-02 03:16:42,079 | INFO | Analisis selesai. Disimpan ke C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\data\export\hasil_analisis.csv dan C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\data\export\hasil_analisis_detail.json
+2026-12-02 03:18:04,080 | INFO | Memuat dwh.fact_pengiriman: 96470 baris (seed=42, n_boot=1000)
+2026-12-02 03:18:56,942 | INFO | Analisis selesai. Disimpan ke C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\data\export\hasil_analisis.csv dan C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\data\export\hasil_analisis_detail.json

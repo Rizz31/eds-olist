@@ -2,3 +2,9 @@ psycopg[binary]==3.3.4
 python-dotenv
 PyYAML==6.0.4
 requests==2.34.2
+pandas
+numpy
+scipy
+streamlit
+plotly
+pytest

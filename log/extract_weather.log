@@ -67,3 +67,21 @@
 2026-12-01 12:46:54,230 | INFO | NULL total={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0}
 2026-12-01 12:50:37,987 | INFO | Memulai extract weather
 2026-12-01 12:50:38,066 | INFO | REPRODUCIBLE valid | rows=20898 | API requests=0
+2026-12-02 03:20:19,626 | INFO | Memulai extract weather
+2026-12-02 03:20:19,689 | ERROR | Extract weather gagal
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\etl\extract_weather.py", line 446, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\etl\extract_weather.py", line 441, in main
+    run_reproducible()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\etl\extract_weather.py", line 406, in run_reproducible
+    count = validate_csv(
+        path,
+    ...<2 lines>...
+        expected_dates,
+    )
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\etl\extract_weather.py", line 270, in validate_csv
+    raise ValueError(f"Jumlah baris {count}, seharusnya {expected_rows}")
+ValueError: Jumlah baris 20898, seharusnya 21600

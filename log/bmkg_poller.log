@@ -38,3 +38,35 @@
 2026-12-02 02:19:56,272 | INFO | BMKG [reproducible] | kota=Medan (Pasar Baru) | adm4=12.71.01.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:19:56.227494+00:00
 2026-12-02 02:19:57,522 | INFO | BMKG [reproducible] | kota=Makassar (Maricaya) | adm4=73.71.03.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:19:57.474068+00:00
 2026-12-02 02:19:57,524 | INFO | Siklus BMKG 1/1 selesai | cycle_id=4 | status=OK | inserted=6 | failed=0
+2026-12-02 02:38:55,984 | INFO | Memulai bmkg_poller | Sumber data prakiraan cuaca: BMKG (https://data.bmkg.go.id/prakiraan-cuaca/)
+2026-12-02 02:38:55,984 | INFO | Konfigurasi: mode=live | cycles=3 | interval=2.0s | delay_city=1.20s
+2026-12-02 02:38:56,221 | INFO | BMKG [live] | kota=Jakarta Pusat (Kemayoran) | adm4=31.71.03.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:38:56.172917+00:00
+2026-12-02 02:38:57,558 | INFO | BMKG [live] | kota=Semarang (Miroto) | adm4=33.74.01.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:38:57.512311+00:00
+2026-12-02 02:38:58,896 | INFO | BMKG [live] | kota=Surabaya (Pradah Kalikendal) | adm4=35.78.21.1004 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:38:58.852165+00:00
+2026-12-02 02:39:00,227 | INFO | BMKG [live] | kota=Bandung (Cipaganti) | adm4=32.73.02.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:00.181393+00:00
+2026-12-02 02:39:01,564 | INFO | BMKG [live] | kota=Medan (Pasar Baru) | adm4=12.71.01.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:01.518361+00:00
+2026-12-02 02:39:02,897 | INFO | BMKG [live] | kota=Makassar (Maricaya) | adm4=73.71.03.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:02.850071+00:00
+2026-12-02 02:39:02,902 | INFO | Siklus BMKG 1/3 selesai | cycle_id=5 | status=OK | inserted=6 | failed=0
+2026-12-02 02:39:05,032 | INFO | BMKG [live] | kota=Jakarta Pusat (Kemayoran) | adm4=31.71.03.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:04.988090+00:00
+2026-12-02 02:39:06,375 | INFO | BMKG [live] | kota=Semarang (Miroto) | adm4=33.74.01.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:06.329022+00:00
+2026-12-02 02:39:07,724 | INFO | BMKG [live] | kota=Surabaya (Pradah Kalikendal) | adm4=35.78.21.1004 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:07.678933+00:00
+2026-12-02 02:39:09,064 | INFO | BMKG [live] | kota=Bandung (Cipaganti) | adm4=32.73.02.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:09.017778+00:00
+2026-12-02 02:39:10,412 | INFO | BMKG [live] | kota=Medan (Pasar Baru) | adm4=12.71.01.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:10.366876+00:00
+2026-12-02 02:39:11,760 | INFO | BMKG [live] | kota=Makassar (Maricaya) | adm4=73.71.03.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:11.715816+00:00
+2026-12-02 02:39:11,762 | INFO | Siklus BMKG 2/3 selesai | cycle_id=6 | status=OK | inserted=6 | failed=0
+2026-12-02 02:39:13,901 | INFO | BMKG [live] | kota=Jakarta Pusat (Kemayoran) | adm4=31.71.03.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:13.854312+00:00
+2026-12-02 02:39:15,247 | INFO | BMKG [live] | kota=Semarang (Miroto) | adm4=33.74.01.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:15.201775+00:00
+2026-12-02 02:39:16,585 | INFO | BMKG [live] | kota=Surabaya (Pradah Kalikendal) | adm4=35.78.21.1004 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:16.536881+00:00
+2026-12-02 02:39:17,923 | INFO | BMKG [live] | kota=Bandung (Cipaganti) | adm4=32.73.02.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:17.874708+00:00
+2026-12-02 02:39:19,261 | INFO | BMKG [live] | kota=Medan (Pasar Baru) | adm4=12.71.01.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:19.215379+00:00
+2026-12-02 02:39:20,596 | INFO | BMKG [live] | kota=Makassar (Maricaya) | adm4=73.71.03.1001 | analysis_date=2026-12-01T12:00:00+00:00 | fetched_at=2026-12-01T19:39:20.549570+00:00
+2026-12-02 02:39:20,601 | INFO | Siklus BMKG 3/3 selesai | cycle_id=7 | status=OK | inserted=6 | failed=0
+2026-12-02 02:39:40,323 | INFO | Memulai bmkg_poller | Sumber data prakiraan cuaca: BMKG (https://data.bmkg.go.id/prakiraan-cuaca/)
+2026-12-02 02:39:40,323 | INFO | Konfigurasi: mode=reproducible | cycles=1 | interval=3600.0s | delay_city=1.20s
+2026-12-02 02:39:40,402 | INFO | BMKG [reproducible] | kota=Jakarta Pusat (Kemayoran) | adm4=31.71.03.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:39:40.356242+00:00
+2026-12-02 02:39:41,649 | INFO | BMKG [reproducible] | kota=Semarang (Miroto) | adm4=33.74.01.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:39:41.603373+00:00
+2026-12-02 02:39:42,896 | INFO | BMKG [reproducible] | kota=Surabaya (Pradah Kalikendal) | adm4=35.78.21.1004 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:39:42.850347+00:00
+2026-12-02 02:39:44,144 | INFO | BMKG [reproducible] | kota=Bandung (Cipaganti) | adm4=32.73.02.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:39:44.097991+00:00
+2026-12-02 02:39:45,393 | INFO | BMKG [reproducible] | kota=Medan (Pasar Baru) | adm4=12.71.01.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:39:45.345816+00:00
+2026-12-02 02:39:46,642 | INFO | BMKG [reproducible] | kota=Makassar (Maricaya) | adm4=73.71.03.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:39:46.594743+00:00
+2026-12-02 02:39:46,645 | INFO | Siklus BMKG 1/1 selesai | cycle_id=8 | status=OK | inserted=6 | failed=0

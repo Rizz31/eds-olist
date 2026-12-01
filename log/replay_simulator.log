@@ -7,3 +7,14 @@
 2026-12-02 02:18:12,674 | INFO | [SIMULASI] Siklus 3 | batch_id=3 | status=OK | selected=100 | inserted=100 | total_live=300 | rentang=2016-10-08T18:45:34..2017-01-06T13:43:16
 2026-12-02 02:19:47,830 | INFO | [SIMULASI] Memulai replay_simulator | batch_size=50 | interval=5.00s | cycles=1 | reset=False
 2026-12-02 02:19:50,674 | INFO | [SIMULASI] Siklus 1 | batch_id=4 | status=OK | selected=50 | inserted=50 | total_live=350 | rentang=2017-01-06T21:27:49..2017-01-13T17:53:10
+2026-12-02 02:38:41,855 | INFO | [SIMULASI] Memulai replay_simulator | batch_size=100 | interval=1.00s | cycles=3 | reset=True
+2026-12-02 02:38:41,923 | INFO | [SIMULASI] Reset tabel replay pada skema live selesai.
+2026-12-02 02:38:45,454 | INFO | [SIMULASI] Siklus 1 | batch_id=1 | status=OK | selected=100 | inserted=100 | total_live=100 | rentang=2016-09-15T12:16:38..2016-10-06T07:08:15
+2026-12-02 02:38:49,161 | INFO | [SIMULASI] Siklus 2 | batch_id=2 | status=OK | selected=100 | inserted=100 | total_live=200 | rentang=2016-10-06T07:53:10..2016-10-08T18:39:08
+2026-12-02 02:38:53,013 | INFO | [SIMULASI] Siklus 3 | batch_id=3 | status=OK | selected=100 | inserted=100 | total_live=300 | rentang=2016-10-08T18:45:34..2017-01-06T13:43:16
+2026-12-02 02:39:37,141 | INFO | [SIMULASI] Memulai replay_simulator | batch_size=100 | interval=5.00s | cycles=1 | reset=False
+2026-12-02 02:39:39,918 | INFO | [SIMULASI] Siklus 1 | batch_id=4 | status=OK | selected=100 | inserted=100 | total_live=400 | rentang=2017-01-06T21:27:49..2017-01-16T22:58:11
+2026-12-02 02:39:55,975 | INFO | [SIMULASI] Memulai replay_simulator | batch_size=100 | interval=5.00s | cycles=1 | reset=False
+2026-12-02 02:39:58,741 | INFO | [SIMULASI] Siklus 1 | batch_id=5 | status=OK | selected=100 | inserted=100 | total_live=500 | rentang=2017-01-16T23:03:40..2017-01-20T11:12:25
+2026-12-02 02:40:14,047 | INFO | [SIMULASI] Memulai replay_simulator | batch_size=100 | interval=5.00s | cycles=1 | reset=False
+2026-12-02 02:40:16,840 | INFO | [SIMULASI] Siklus 1 | batch_id=6 | status=OK | selected=100 | inserted=100 | total_live=600 | rentang=2017-01-20T11:38:56..2017-01-23T20:46:11

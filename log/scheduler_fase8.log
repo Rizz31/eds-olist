@@ -28,3 +28,39 @@
 2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=73.71.03.1001 | analysis_date=2026-12-01 00:00:00+00:00 | rows=1 | dup=0 | 2026-12-01 19:19:57.474068+00:00 .. 2026-12-01 19:19:57.474068+00:00
 2026-12-02 02:19:57,570 | INFO | [BMKG_POLLER]  - adm4=73.71.03.1001 | analysis_date=2026-12-01 12:00:00+00:00 | rows=3 | dup=2 | 2026-12-01 19:19:20.629424+00:00 .. 2026-12-01 19:19:38.383877+00:00
 2026-12-02 02:19:58,571 | INFO | Scheduler Fase 8 selesai sesuai durasi.
+2026-12-02 02:39:36,881 | INFO | Scheduler Fase 8 mulai | replay_interval=15.0s (batch=100) | bmkg_interval=3600.0s (mode=reproducible) | duration=45.0s
+2026-12-02 02:39:36,882 | INFO | Menjalankan REPLAY_SIMULASI (percobaan 1/3): C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\python.exe -m etl.replay_simulator --batch-size 100 --cycles 1
+2026-12-02 02:39:39,949 | INFO | [REPLAY_SIMULASI] 2026-12-02 02:39:37,141 | INFO | [SIMULASI] Memulai replay_simulator | batch_size=100 | interval=5.00s | cycles=1 | reset=False
+2026-12-02 02:39:39,949 | INFO | [REPLAY_SIMULASI] 2026-12-02 02:39:39,918 | INFO | [SIMULASI] Siklus 1 | batch_id=4 | status=OK | selected=100 | inserted=100 | total_live=400 | rentang=2017-01-06T21:27:49..2017-01-16T22:58:11
+2026-12-02 02:39:39,949 | INFO | Menjalankan BMKG_POLLER (percobaan 1/3): C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\python.exe -m etl.bmkg_poller --mode reproducible --cycles 1 --report-u4
+2026-12-02 02:39:46,690 | INFO | [BMKG_POLLER] 2026-12-02 02:39:40,323 | INFO | Memulai bmkg_poller | Sumber data prakiraan cuaca: BMKG (https://data.bmkg.go.id/prakiraan-cuaca/)
+2026-12-02 02:39:46,690 | INFO | [BMKG_POLLER] 2026-12-02 02:39:40,323 | INFO | Konfigurasi: mode=reproducible | cycles=1 | interval=3600.0s | delay_city=1.20s
+2026-12-02 02:39:46,690 | INFO | [BMKG_POLLER] 2026-12-02 02:39:40,402 | INFO | BMKG [reproducible] | kota=Jakarta Pusat (Kemayoran) | adm4=31.71.03.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:39:40.356242+00:00
+2026-12-02 02:39:46,690 | INFO | [BMKG_POLLER] 2026-12-02 02:39:41,649 | INFO | BMKG [reproducible] | kota=Semarang (Miroto) | adm4=33.74.01.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:39:41.603373+00:00
+2026-12-02 02:39:46,690 | INFO | [BMKG_POLLER] 2026-12-02 02:39:42,896 | INFO | BMKG [reproducible] | kota=Surabaya (Pradah Kalikendal) | adm4=35.78.21.1004 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:39:42.850347+00:00
+2026-12-02 02:39:46,690 | INFO | [BMKG_POLLER] 2026-12-02 02:39:44,144 | INFO | BMKG [reproducible] | kota=Bandung (Cipaganti) | adm4=32.73.02.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:39:44.097991+00:00
+2026-12-02 02:39:46,690 | INFO | [BMKG_POLLER] 2026-12-02 02:39:45,393 | INFO | BMKG [reproducible] | kota=Medan (Pasar Baru) | adm4=12.71.01.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:39:45.345816+00:00
+2026-12-02 02:39:46,690 | INFO | [BMKG_POLLER] 2026-12-02 02:39:46,642 | INFO | BMKG [reproducible] | kota=Makassar (Maricaya) | adm4=73.71.03.1001 | analysis_date=2026-12-01T00:00:00+00:00 | fetched_at=2026-12-01T19:39:46.594743+00:00
+2026-12-02 02:39:46,690 | INFO | [BMKG_POLLER] 2026-12-02 02:39:46,645 | INFO | Siklus BMKG 1/1 selesai | cycle_id=8 | status=OK | inserted=6 | failed=0
+2026-12-02 02:39:46,690 | INFO | [BMKG_POLLER] 
+2026-12-02 02:39:46,690 | INFO | [BMKG_POLLER] [U4 BMKG DUPLICATE CHECK] Sumber data prakiraan cuaca: BMKG (https://data.bmkg.go.id/prakiraan-cuaca/)
+2026-12-02 02:39:46,690 | INFO | [BMKG_POLLER] Total grup unik (adm4, analysis_date): 12 | Total baris: 48 | Duplikat ekstra: 36
+2026-12-02 02:39:46,690 | INFO | [BMKG_POLLER]  - adm4=12.71.01.1001 | analysis_date=2026-12-01 00:00:00+00:00 | rows=2 | dup=1 | 2026-12-01 19:19:56.227494+00:00 .. 2026-12-01 19:39:45.345816+00:00
+2026-12-02 02:39:46,691 | INFO | [BMKG_POLLER]  - adm4=12.71.01.1001 | analysis_date=2026-12-01 12:00:00+00:00 | rows=6 | dup=5 | 2026-12-01 19:19:19.267498+00:00 .. 2026-12-01 19:39:19.215379+00:00
+2026-12-02 02:39:46,691 | INFO | [BMKG_POLLER]  - adm4=31.71.03.1001 | analysis_date=2026-12-01 00:00:00+00:00 | rows=2 | dup=1 | 2026-12-01 19:19:51.236720+00:00 .. 2026-12-01 19:39:40.356242+00:00
+2026-12-02 02:39:46,691 | INFO | [BMKG_POLLER]  - adm4=31.71.03.1001 | analysis_date=2026-12-01 12:00:00+00:00 | rows=6 | dup=5 | 2026-12-01 19:19:13.832593+00:00 .. 2026-12-01 19:39:13.854312+00:00
+2026-12-02 02:39:46,691 | INFO | [BMKG_POLLER]  - adm4=32.73.02.1001 | analysis_date=2026-12-01 00:00:00+00:00 | rows=2 | dup=1 | 2026-12-01 19:19:54.976868+00:00 .. 2026-12-01 19:39:44.097991+00:00
+2026-12-02 02:39:46,691 | INFO | [BMKG_POLLER]  - adm4=32.73.02.1001 | analysis_date=2026-12-01 12:00:00+00:00 | rows=6 | dup=5 | 2026-12-01 19:19:17.918352+00:00 .. 2026-12-01 19:39:17.874708+00:00
+2026-12-02 02:39:46,691 | INFO | [BMKG_POLLER]  - adm4=33.74.01.1001 | analysis_date=2026-12-01 00:00:00+00:00 | rows=2 | dup=1 | 2026-12-01 19:19:52.484313+00:00 .. 2026-12-01 19:39:41.603373+00:00
+2026-12-02 02:39:46,691 | INFO | [BMKG_POLLER]  - adm4=33.74.01.1001 | analysis_date=2026-12-01 12:00:00+00:00 | rows=6 | dup=5 | 2026-12-01 19:19:15.187476+00:00 .. 2026-12-01 19:39:15.201775+00:00
+2026-12-02 02:39:46,691 | INFO | [BMKG_POLLER]  - adm4=35.78.21.1004 | analysis_date=2026-12-01 00:00:00+00:00 | rows=2 | dup=1 | 2026-12-01 19:19:53.731554+00:00 .. 2026-12-01 19:39:42.850347+00:00
+2026-12-02 02:39:46,691 | INFO | [BMKG_POLLER]  - adm4=35.78.21.1004 | analysis_date=2026-12-01 12:00:00+00:00 | rows=6 | dup=5 | 2026-12-01 19:19:16.564135+00:00 .. 2026-12-01 19:39:16.536881+00:00
+2026-12-02 02:39:46,691 | INFO | [BMKG_POLLER]  - adm4=73.71.03.1001 | analysis_date=2026-12-01 00:00:00+00:00 | rows=2 | dup=1 | 2026-12-01 19:19:57.474068+00:00 .. 2026-12-01 19:39:46.594743+00:00
+2026-12-02 02:39:46,691 | INFO | [BMKG_POLLER]  - adm4=73.71.03.1001 | analysis_date=2026-12-01 12:00:00+00:00 | rows=6 | dup=5 | 2026-12-01 19:19:20.629424+00:00 .. 2026-12-01 19:39:20.549570+00:00
+2026-12-02 02:39:55,694 | INFO | Menjalankan REPLAY_SIMULASI (percobaan 1/3): C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\python.exe -m etl.replay_simulator --batch-size 100 --cycles 1
+2026-12-02 02:39:58,772 | INFO | [REPLAY_SIMULASI] 2026-12-02 02:39:55,975 | INFO | [SIMULASI] Memulai replay_simulator | batch_size=100 | interval=5.00s | cycles=1 | reset=False
+2026-12-02 02:39:58,772 | INFO | [REPLAY_SIMULASI] 2026-12-02 02:39:58,741 | INFO | [SIMULASI] Siklus 1 | batch_id=5 | status=OK | selected=100 | inserted=100 | total_live=500 | rentang=2017-01-16T23:03:40..2017-01-20T11:12:25
+2026-12-02 02:40:13,779 | INFO | Menjalankan REPLAY_SIMULASI (percobaan 1/3): C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\python.exe -m etl.replay_simulator --batch-size 100 --cycles 1
+2026-12-02 02:40:16,870 | INFO | [REPLAY_SIMULASI] 2026-12-02 02:40:14,047 | INFO | [SIMULASI] Memulai replay_simulator | batch_size=100 | interval=5.00s | cycles=1 | reset=False
+2026-12-02 02:40:16,870 | INFO | [REPLAY_SIMULASI] 2026-12-02 02:40:16,840 | INFO | [SIMULASI] Siklus 1 | batch_id=6 | status=OK | selected=100 | inserted=100 | total_live=600 | rentang=2017-01-20T11:38:56..2017-01-23T20:46:11
+2026-12-02 02:40:22,873 | INFO | Scheduler Fase 8 selesai sesuai durasi.
