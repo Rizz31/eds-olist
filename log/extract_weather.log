@@ -1,0 +1,69 @@
+2026-12-01 12:43:22,263 | INFO | Memulai extract weather
+2026-12-01 12:43:22,291 | INFO | LIVE dimulai | states=27 | tanggal=2016-09-04..2018-10-17 | target_rows=20898
+2026-12-01 12:43:23,435 | INFO | AC | HTTP=200 | attempt=1 | duration=1.14s | cache=MISS
+2026-12-01 12:43:23,436 | INFO | AC | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=1.14s
+2026-12-01 12:43:25,566 | INFO | AL | HTTP=200 | attempt=1 | duration=0.93s | cache=MISS
+2026-12-01 12:43:25,566 | INFO | AL | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=0.93s
+2026-12-01 12:43:44,017 | WARNING | AM | HTTP=None | attempt=1 gagal: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host> | retry 1.0s
+2026-12-01 12:43:46,110 | INFO | AM | HTTP=200 | attempt=2 | duration=1.08s | cache=MISS
+2026-12-01 12:43:46,111 | INFO | AM | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=19.34s
+2026-12-01 12:43:48,682 | INFO | AP | HTTP=200 | attempt=1 | duration=1.37s | cache=MISS
+2026-12-01 12:43:48,685 | INFO | AP | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=1.37s
+2026-12-01 12:44:07,444 | WARNING | BA | HTTP=None | attempt=1 gagal: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host> | retry 1.7s
+2026-12-01 12:44:10,082 | INFO | BA | HTTP=200 | attempt=2 | duration=0.94s | cache=MISS
+2026-12-01 12:44:10,085 | INFO | BA | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=20.20s
+2026-12-01 12:44:28,890 | WARNING | CE | HTTP=None | attempt=1 gagal: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host> | retry 1.9s
+2026-12-01 12:44:31,765 | INFO | CE | HTTP=200 | attempt=2 | duration=1.01s | cache=MISS
+2026-12-01 12:44:31,766 | INFO | CE | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=20.48s
+2026-12-01 12:44:33,898 | INFO | DF | HTTP=200 | attempt=1 | duration=0.93s | cache=MISS
+2026-12-01 12:44:33,899 | INFO | DF | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=0.93s
+2026-12-01 12:44:36,101 | INFO | ES | HTTP=200 | attempt=1 | duration=1.00s | cache=MISS
+2026-12-01 12:44:36,103 | INFO | ES | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=1.00s
+2026-12-01 12:44:38,343 | INFO | GO | HTTP=200 | attempt=1 | duration=1.04s | cache=MISS
+2026-12-01 12:44:38,344 | INFO | GO | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=1.04s
+2026-12-01 12:44:57,259 | WARNING | MA | HTTP=None | attempt=1 gagal: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host> | retry 1.6s
+2026-12-01 12:45:00,121 | INFO | MA | HTTP=200 | attempt=2 | duration=1.28s | cache=MISS
+2026-12-01 12:45:00,125 | INFO | MA | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=20.58s
+2026-12-01 12:45:02,347 | INFO | MG | HTTP=200 | attempt=1 | duration=1.02s | cache=MISS
+2026-12-01 12:45:02,348 | INFO | MG | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=1.02s
+2026-12-01 12:45:04,525 | INFO | MS | HTTP=200 | attempt=1 | duration=0.98s | cache=MISS
+2026-12-01 12:45:04,527 | INFO | MS | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=0.98s
+2026-12-01 12:45:23,226 | WARNING | MT | HTTP=None | attempt=1 gagal: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host> | retry 1.4s
+2026-12-01 12:45:25,697 | INFO | MT | HTTP=200 | attempt=2 | duration=1.05s | cache=MISS
+2026-12-01 12:45:25,698 | INFO | MT | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=19.97s
+2026-12-01 12:45:27,915 | INFO | PA | HTTP=200 | attempt=1 | duration=1.02s | cache=MISS
+2026-12-01 12:45:27,916 | INFO | PA | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=1.02s
+2026-12-01 12:45:30,158 | INFO | PB | HTTP=200 | attempt=1 | duration=1.04s | cache=MISS
+2026-12-01 12:45:30,159 | INFO | PB | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=1.04s
+2026-12-01 12:45:32,330 | INFO | PE | HTTP=200 | attempt=1 | duration=0.97s | cache=MISS
+2026-12-01 12:45:32,331 | INFO | PE | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=0.97s
+2026-12-01 12:45:50,943 | WARNING | PI | HTTP=None | attempt=1 gagal: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host> | retry 1.3s
+2026-12-01 12:45:53,161 | INFO | PI | HTTP=200 | attempt=2 | duration=0.97s | cache=MISS
+2026-12-01 12:45:53,162 | INFO | PI | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=19.63s
+2026-12-01 12:46:11,714 | WARNING | PR | HTTP=None | attempt=1 gagal: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host> | retry 1.9s
+2026-12-01 12:46:14,543 | INFO | PR | HTTP=200 | attempt=2 | duration=0.95s | cache=MISS
+2026-12-01 12:46:14,544 | INFO | PR | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=20.18s
+2026-12-01 12:46:33,200 | WARNING | RJ | HTTP=None | attempt=1 gagal: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host> | retry 1.9s
+2026-12-01 12:46:36,025 | INFO | RJ | HTTP=200 | attempt=2 | duration=0.95s | cache=MISS
+2026-12-01 12:46:36,027 | INFO | RJ | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=20.28s
+2026-12-01 12:46:38,415 | INFO | RN | HTTP=200 | attempt=1 | duration=1.19s | cache=MISS
+2026-12-01 12:46:38,418 | INFO | RN | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=1.19s
+2026-12-01 12:46:40,909 | INFO | RO | HTTP=200 | attempt=1 | duration=1.29s | cache=MISS
+2026-12-01 12:46:40,911 | INFO | RO | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=1.29s
+2026-12-01 12:46:43,332 | INFO | RR | HTTP=200 | attempt=1 | duration=1.22s | cache=MISS
+2026-12-01 12:46:43,333 | INFO | RR | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=1.22s
+2026-12-01 12:46:45,464 | INFO | RS | HTTP=200 | attempt=1 | duration=0.93s | cache=MISS
+2026-12-01 12:46:45,465 | INFO | RS | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=0.93s
+2026-12-01 12:46:47,625 | INFO | SC | HTTP=200 | attempt=1 | duration=0.96s | cache=MISS
+2026-12-01 12:46:47,626 | INFO | SC | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=0.96s
+2026-12-01 12:46:49,757 | INFO | SE | HTTP=200 | attempt=1 | duration=0.93s | cache=MISS
+2026-12-01 12:46:49,759 | INFO | SE | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=0.93s
+2026-12-01 12:46:51,918 | INFO | SP | HTTP=200 | attempt=1 | duration=0.96s | cache=MISS
+2026-12-01 12:46:51,921 | INFO | SP | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=0.96s
+2026-12-01 12:46:54,111 | INFO | TO | HTTP=200 | attempt=1 | duration=0.99s | cache=MISS
+2026-12-01 12:46:54,113 | INFO | TO | rows=774 | nulls={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0} | elapsed=0.99s
+2026-12-01 12:46:54,229 | INFO | LIVE selesai | rows=20898 | csv=C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\data\snapshots\open_meteo\weather_daily_candidate_20261201_124654.csv
+2026-12-01 12:46:54,230 | INFO | SHA256=7b3df2459f80089741454233cb6ea0e6531db3f5be5174e929c652247e302efd
+2026-12-01 12:46:54,230 | INFO | NULL total={'precipitation_sum': 0, 'temperature_2m_mean': 0, 'wind_speed_10m_max': 0}
+2026-12-01 12:50:37,987 | INFO | Memulai extract weather
+2026-12-01 12:50:38,066 | INFO | REPRODUCIBLE valid | rows=20898 | API requests=0

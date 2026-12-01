@@ -1,0 +1,31 @@
+﻿project: Enterprise Data System
+phase: 6
+
+settings:
+  timezone: America/Sao_Paulo
+  snapshot_max_age_hours: 24
+  late_rate_warning_percent: 20
+  monthly_min_orders: 100
+  coordinate_bounds:
+    min_lat: -34
+    max_lat: 6
+    min_lng: -74
+    max_lng: -32
+
+rules:
+  - {code: C1, aspect: Completeness, description: "Tanggal tiba kosong pada order delivered", threshold_percent: 0, severity: ERROR}
+  - {code: C2, aspect: Completeness, description: "Komentar ulasan kosong", threshold_percent: 60, severity: WARN}
+  - {code: C3, aspect: Completeness, description: "Tanggal persetujuan order kosong", threshold_percent: 1, severity: WARN}
+  - {code: U1, aspect: Uniqueness, description: "ZIP prefix memiliki lebih dari satu baris geolokasi", threshold_percent: 0, severity: WARN}
+  - {code: U2, aspect: Uniqueness, description: "Order memiliki lebih dari satu ulasan", threshold_percent: 0, severity: WARN}
+  - {code: U3, aspect: Uniqueness, description: "order_id ganda pada tabel orders", threshold_percent: 0, severity: ERROR}
+  - {code: U4, aspect: Uniqueness, description: "Duplikasi polling BMKG berdasarkan wilayah dan waktu analisis", threshold_percent: 0, severity: WARN}
+  - {code: V1, aspect: Validity, description: "Tanggal tiba lebih awal daripada tanggal pembelian", threshold_percent: 0, severity: ERROR}
+  - {code: V2, aspect: Validity, description: "Tanggal serah kurir lebih awal daripada tanggal pembelian", threshold_percent: 0, severity: ERROR}
+  - {code: V3, aspect: Validity, description: "Koordinat di luar kotak batas pemeriksaan Brasil", threshold_percent: 0, severity: WARN}
+  - {code: V4, aspect: Validity, description: "Review score di luar rentang 1 sampai 5", threshold_percent: 0, severity: ERROR}
+  - {code: V5, aspect: Validity, description: "Tanggal estimasi lebih awal daripada tanggal pembelian", threshold_percent: 0, severity: ERROR}
+  - {code: T1, aspect: Timeliness, description: "Proporsi pesanan terlambat", threshold_percent: 20, severity: WARN}
+  - {code: T2, aspect: Timeliness, description: "Cakupan pesanan per bulan", threshold_percent: 0, severity: WARN}
+  - {code: T3, aspect: Timeliness, description: "Umur snapshot cuaca Open-Meteo", threshold_percent: 0, severity: WARN}
+  - {code: K1, aspect: Consistency, description: "State pelanggan berbeda dengan state geolokasi untuk ZIP yang unik", threshold_percent: 0, severity: WARN}

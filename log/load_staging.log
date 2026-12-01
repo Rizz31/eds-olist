@@ -1,0 +1,121 @@
+2026-12-01 11:57:28,099 | INFO | Memulai proses load staging
+2026-12-01 11:57:28,198 | INFO | VALID | olist_customers_dataset.csv | olist_customers | 99441 baris | SHA256 cocok
+2026-12-01 11:57:28,831 | INFO | VALID | olist_geolocation_dataset.csv | olist_geolocation | 1000163 baris | SHA256 cocok
+2026-12-01 11:57:28,979 | INFO | VALID | olist_orders_dataset.csv | olist_orders | 99441 baris | SHA256 cocok
+2026-12-01 11:57:29,118 | INFO | VALID | olist_order_items_dataset.csv | olist_order_items | 112650 baris | SHA256 cocok
+2026-12-01 11:57:29,188 | INFO | VALID | olist_order_payments_dataset.csv | olist_order_payments | 103886 baris | SHA256 cocok
+2026-12-01 11:57:29,342 | INFO | VALID | olist_order_reviews_dataset.csv | olist_order_reviews | 99224 baris | SHA256 cocok
+2026-12-01 11:57:29,378 | INFO | VALID | olist_products_dataset.csv | olist_products | 32951 baris | SHA256 cocok
+2026-12-01 11:57:29,393 | INFO | VALID | olist_sellers_dataset.csv | olist_sellers | 3095 baris | SHA256 cocok
+2026-12-01 11:57:29,404 | INFO | VALID | product_category_name_translation.csv | product_category_name_translation | 71 baris | SHA256 cocok
+2026-12-01 11:57:29,603 | ERROR | Load staging gagal; transaksi dibatalkan jika sudah dimulai
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\etl\load_staging.py", line 385, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\etl\load_staging.py", line 356, in main
+    with psycopg.connect(**conn_args) as conn:
+         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\.venv\Lib\site-packages\psycopg\connection.py", line 130, in connect
+    raise new_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "eds_admin"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "eds_admin"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "eds_admin"
+2026-12-01 12:02:22,333 | INFO | Memulai proses load staging
+2026-12-01 12:02:22,408 | INFO | VALID | olist_customers_dataset.csv | olist_customers | 99441 baris | SHA256 cocok
+2026-12-01 12:02:23,016 | INFO | VALID | olist_geolocation_dataset.csv | olist_geolocation | 1000163 baris | SHA256 cocok
+2026-12-01 12:02:23,147 | INFO | VALID | olist_orders_dataset.csv | olist_orders | 99441 baris | SHA256 cocok
+2026-12-01 12:02:23,265 | INFO | VALID | olist_order_items_dataset.csv | olist_order_items | 112650 baris | SHA256 cocok
+2026-12-01 12:02:23,320 | INFO | VALID | olist_order_payments_dataset.csv | olist_order_payments | 103886 baris | SHA256 cocok
+2026-12-01 12:02:23,441 | INFO | VALID | olist_order_reviews_dataset.csv | olist_order_reviews | 99224 baris | SHA256 cocok
+2026-12-01 12:02:23,467 | INFO | VALID | olist_products_dataset.csv | olist_products | 32951 baris | SHA256 cocok
+2026-12-01 12:02:23,471 | INFO | VALID | olist_sellers_dataset.csv | olist_sellers | 3095 baris | SHA256 cocok
+2026-12-01 12:02:23,472 | INFO | VALID | product_category_name_translation.csv | product_category_name_translation | 71 baris | SHA256 cocok
+2026-12-01 12:02:23,534 | ERROR | Load staging gagal; transaksi dibatalkan jika sudah dimulai
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\etl\load_staging.py", line 385, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\etl\load_staging.py", line 356, in main
+    with psycopg.connect(**conn_args) as conn:
+         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\.venv\Lib\site-packages\psycopg\connection.py", line 130, in connect
+    raise new_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "eds_admin"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "eds_admin"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "eds_admin"
+2026-12-01 12:02:52,266 | INFO | Memulai proses load staging
+2026-12-01 12:02:52,340 | INFO | VALID | olist_customers_dataset.csv | olist_customers | 99441 baris | SHA256 cocok
+2026-12-01 12:02:52,955 | INFO | VALID | olist_geolocation_dataset.csv | olist_geolocation | 1000163 baris | SHA256 cocok
+2026-12-01 12:02:53,087 | INFO | VALID | olist_orders_dataset.csv | olist_orders | 99441 baris | SHA256 cocok
+2026-12-01 12:02:53,206 | INFO | VALID | olist_order_items_dataset.csv | olist_order_items | 112650 baris | SHA256 cocok
+2026-12-01 12:02:53,270 | INFO | VALID | olist_order_payments_dataset.csv | olist_order_payments | 103886 baris | SHA256 cocok
+2026-12-01 12:02:53,392 | INFO | VALID | olist_order_reviews_dataset.csv | olist_order_reviews | 99224 baris | SHA256 cocok
+2026-12-01 12:02:53,418 | INFO | VALID | olist_products_dataset.csv | olist_products | 32951 baris | SHA256 cocok
+2026-12-01 12:02:53,420 | INFO | VALID | olist_sellers_dataset.csv | olist_sellers | 3095 baris | SHA256 cocok
+2026-12-01 12:02:53,421 | INFO | VALID | product_category_name_translation.csv | product_category_name_translation | 71 baris | SHA256 cocok
+2026-12-01 12:02:53,483 | ERROR | Load staging gagal; transaksi dibatalkan jika sudah dimulai
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\etl\load_staging.py", line 385, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\etl\load_staging.py", line 356, in main
+    with psycopg.connect(**conn_args) as conn:
+         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\.venv\Lib\site-packages\psycopg\connection.py", line 130, in connect
+    raise new_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "eds_admin"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "eds_admin"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "eds_admin"
+2026-12-01 12:03:36,702 | INFO | Memulai proses load staging
+2026-12-01 12:03:36,776 | INFO | VALID | olist_customers_dataset.csv | olist_customers | 99441 baris | SHA256 cocok
+2026-12-01 12:03:37,382 | INFO | VALID | olist_geolocation_dataset.csv | olist_geolocation | 1000163 baris | SHA256 cocok
+2026-12-01 12:03:37,516 | INFO | VALID | olist_orders_dataset.csv | olist_orders | 99441 baris | SHA256 cocok
+2026-12-01 12:03:37,633 | INFO | VALID | olist_order_items_dataset.csv | olist_order_items | 112650 baris | SHA256 cocok
+2026-12-01 12:03:37,690 | INFO | VALID | olist_order_payments_dataset.csv | olist_order_payments | 103886 baris | SHA256 cocok
+2026-12-01 12:03:37,817 | INFO | VALID | olist_order_reviews_dataset.csv | olist_order_reviews | 99224 baris | SHA256 cocok
+2026-12-01 12:03:37,843 | INFO | VALID | olist_products_dataset.csv | olist_products | 32951 baris | SHA256 cocok
+2026-12-01 12:03:37,845 | INFO | VALID | olist_sellers_dataset.csv | olist_sellers | 3095 baris | SHA256 cocok
+2026-12-01 12:03:37,847 | INFO | VALID | product_category_name_translation.csv | product_category_name_translation | 71 baris | SHA256 cocok
+2026-12-01 12:03:37,907 | ERROR | Load staging gagal; transaksi dibatalkan jika sudah dimulai
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\etl\load_staging.py", line 385, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\etl\load_staging.py", line 356, in main
+    with psycopg.connect(**conn_args) as conn:
+         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\.venv\Lib\site-packages\psycopg\connection.py", line 130, in connect
+    raise new_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "eds_admin"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "eds_admin"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "eds_admin"
+2026-12-01 12:14:48,442 | INFO | Memulai proses load staging
+2026-12-01 12:14:48,519 | INFO | VALID | olist_customers_dataset.csv | olist_customers | 99441 baris | SHA256 cocok
+2026-12-01 12:14:49,136 | INFO | VALID | olist_geolocation_dataset.csv | olist_geolocation | 1000163 baris | SHA256 cocok
+2026-12-01 12:14:49,267 | INFO | VALID | olist_orders_dataset.csv | olist_orders | 99441 baris | SHA256 cocok
+2026-12-01 12:14:49,383 | INFO | VALID | olist_order_items_dataset.csv | olist_order_items | 112650 baris | SHA256 cocok
+2026-12-01 12:14:49,441 | INFO | VALID | olist_order_payments_dataset.csv | olist_order_payments | 103886 baris | SHA256 cocok
+2026-12-01 12:14:49,562 | INFO | VALID | olist_order_reviews_dataset.csv | olist_order_reviews | 99224 baris | SHA256 cocok
+2026-12-01 12:14:49,591 | INFO | VALID | olist_products_dataset.csv | olist_products | 32951 baris | SHA256 cocok
+2026-12-01 12:14:49,594 | INFO | VALID | olist_sellers_dataset.csv | olist_sellers | 3095 baris | SHA256 cocok
+2026-12-01 12:14:49,595 | INFO | VALID | product_category_name_translation.csv | product_category_name_translation | 71 baris | SHA256 cocok
+2026-12-01 12:14:49,671 | INFO | Struktur sembilan tabel staging cocok
+2026-12-01 12:14:49,706 | INFO | Seluruh tabel staging CSV berhasil di-TRUNCATE
+2026-12-01 12:14:50,038 | INFO | LOADED | olist_customers | 99441 baris
+2026-12-01 12:14:52,747 | INFO | LOADED | olist_geolocation | 1000163 baris
+2026-12-01 12:14:53,674 | INFO | LOADED | olist_orders | 99441 baris
+2026-12-01 12:14:54,520 | INFO | LOADED | olist_order_items | 112650 baris
+2026-12-01 12:14:54,747 | INFO | LOADED | olist_order_payments | 103886 baris
+2026-12-01 12:14:55,637 | INFO | LOADED | olist_order_reviews | 99224 baris
+2026-12-01 12:14:55,737 | INFO | LOADED | olist_products | 32951 baris
+2026-12-01 12:14:55,818 | INFO | LOADED | olist_sellers | 3095 baris
+2026-12-01 12:14:55,823 | INFO | LOADED | product_category_name_translation | 71 baris
+2026-12-01 12:14:55,832 | INFO | TRANSAKSI BERHASIL
+2026-12-01 12:14:55,832 | INFO | Total file : 9
+2026-12-01 12:14:55,832 | INFO | Total baris: 1550922
+2026-12-01 12:14:55,832 | INFO | Metadata   : 52 kolom katalog diperbarui

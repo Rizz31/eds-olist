@@ -1,0 +1,8 @@
+2026-12-01 13:01:03,676 | INFO | Memulai load weather | rows=20898 | sha256=7b3df2459f80089741454233cb6ea0e6531db3f5be5174e929c652247e302efd
+2026-12-01 13:01:04,325 | INFO | Load berhasil | staging=20898 | fact=20898
+2026-12-01 13:01:45,457 | INFO | Memulai load weather | rows=20898 | sha256=7b3df2459f80089741454233cb6ea0e6531db3f5be5174e929c652247e302efd
+2026-12-01 13:01:46,005 | INFO | Load berhasil | staging=20898 | fact=20898
+2026-12-01 13:02:59,860 | INFO | Memulai load weather | rows=20898 | sha256=7b3df2459f80089741454233cb6ea0e6531db3f5be5174e929c652247e302efd
+2026-12-01 13:03:00,296 | INFO | Load berhasil | staging=20898 | fact=20898
+2026-12-01 14:49:46,737 | INFO | Memulai load weather | rows=20898 | sha256=7b3df2459f80089741454233cb6ea0e6531db3f5be5174e929c652247e302efd
+2026-12-01 14:49:47,612 | INFO | Load berhasil | staging=20898 | fact=20898

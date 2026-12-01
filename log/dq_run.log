@@ -1,0 +1,16 @@
+2026-12-01 22:07:37,205 | ERROR | DQ gagal: syntax error at or near "﻿"
+LINE 1: ﻿
+        ^
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\dq\run_dq.py", line 258, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\dq\run_dq.py", line 88, in main
+    cur.execute(sql)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\.venv\Lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.SyntaxError: syntax error at or near "﻿"
+LINE 1: ﻿
+        ^
+2026-12-01 22:08:47,400 | INFO | DQ selesai | run_id=bcc9a86f-37f9-40ac-8030-6d73d023eaa3 | rules=16 | csv=C:\Users\USER\Desktop\Proyek_Enterprise_Data_System\data\export\dq_sebelum_sesudah.csv
